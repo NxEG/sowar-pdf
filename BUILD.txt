@@ -1,7 +1,7 @@
 # BUILD — بصمة البناء (كل ملف لوحده)
 zip: sowar-pdf.zip
-zip_sha256: 84003616eefecdfabcff37bd3335d08bc371e992ebc408bb1b0f3513a6c5b9a9
-zip_bytes: 269522
+zip_sha256: 259ae9232236042bfbfacd77530abf1a04dc986907036f5224acc15092da70cc
+zip_bytes: 269537
 fetch_calls_app_code: 0
 fetch_calls_service_worker: 1  (same-origin cache only)
 external_urls_in_code: 4
@@ -22,7 +22,7 @@ licenses.html          aad8f3f767ab8f64464cf5ad9d6d49fd450ffd72ae40cfcbb7a441009
 manifest.webmanifest   418b1d8d0d837bd37c5e79255256b2bf3e9d4b23e1feaa3860036584a07eeda0
 privacy.html           51ff50bb81edc8a81b254d15b15d7673d30abc7acd3ccb44e67e23f60c5f4016
 robots.txt             16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95
-sitemap.xml            911371247eaa4c0410fb3350d0ae92229d7874d535e0f32318f60fffa6bf97bf
+sitemap.xml            ba5358f820375707388a971faa0fed8264919ae2627ff5e5129158af23331acb
 styles.css             42f77795c003bae98cdbed638773714a793032cda7486fb2ac86b016184dc088
 sw.js                  342abae4b0a6aae8fdafb4e2c994efa7f25beaa986df75babe7cc6debb945a92
 vendor/LICENSE-pdf-lib.md f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb
