@@ -1,10 +1,10 @@
 # BUILD — بصمة البناء (كل ملف لوحده)
 zip: sowar-pdf.zip
-zip_sha256: 4e968e82a41a0ff9bc04ab7edca9ff59ea484a82a1f5a4a6f50be4fc06ad47ce
-zip_bytes: 268968
+zip_sha256: 84003616eefecdfabcff37bd3335d08bc371e992ebc408bb1b0f3513a6c5b9a9
+zip_bytes: 269522
 fetch_calls_app_code: 0
 fetch_calls_service_worker: 1  (same-origin cache only)
-external_urls_in_code: 3
+external_urls_in_code: 4
 zip_deterministic: yes  (sorted entries, fixed 1980-01-01 timestamps, deflate 9)
 
 ## هاش كل ملف جوّه الزيب
@@ -17,7 +17,7 @@ fonts/cairo-400.woff2  1b36945f5f6a3d1fed3783999b887d0c56cfd66a41a04212a28aa79ab
 fonts/cairo-600.woff2  621909d2e4c8720d3af3a74028556956d343baaa5be48c47a0ad406607fc6515
 fonts/cairo-700.woff2  673212b4908a9a6366ad6beb8a8a58c91bc3cb7e6cc4802b315a240c2dd80eb9
 icon.svg               246e007042c98661598e20309367aede18f8475e78e6f4d971db380a190485be
-index.html             903d917e4f75adf12ab1637083c6e72b599d7e4069606726caa7cfaad882b2d9
+index.html             79ee4bd438165954ef3b0a3c9c5aa0a3486ad2b6427c53ba0cc99282cbda6d27
 licenses.html          aad8f3f767ab8f64464cf5ad9d6d49fd450ffd72ae40cfcbb7a441009059e6a5
 manifest.webmanifest   418b1d8d0d837bd37c5e79255256b2bf3e9d4b23e1feaa3860036584a07eeda0
 privacy.html           51ff50bb81edc8a81b254d15b15d7673d30abc7acd3ccb44e67e23f60c5f4016
