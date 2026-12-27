@@ -1,0 +1,15 @@
+{
+  "name": "صور إلى PDF",
+  "short_name": "صور PDF",
+  "description": "حوّل صورك لملف PDF واحد على جهازك — بدون رفع ولا حساب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F5F8",
+  "theme_color": "#123A5B",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

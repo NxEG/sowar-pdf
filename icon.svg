@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="صور إلى PDF">
+  <rect width="64" height="64" rx="14" fill="#123A5B"/>
+  <rect x="12" y="10" width="26" height="34" rx="3" fill="#E8EFF5"/>
+  <path d="M17 36l6-7 5 5 3-4 5 6" fill="none" stroke="#0F6FA8" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="20" cy="20" r="2.6" fill="#0F6FA8"/>
+  <rect x="34" y="26" width="20" height="26" rx="3" fill="#0F6FA8"/>
+  <text x="44" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#fff">PDF</text>
+</svg>

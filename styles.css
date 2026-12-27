@@ -1,0 +1,56 @@
+:root{
+  --bg:#F2F5F8; --ink:#14232F; --ink-2:#54687A; --line:#D3DEE7; --soft:#E8EFF5;
+  --navy:#123A5B; --accent:#0F6FA8; --accent-2:#0B5C8C; --ok:#1C7A4A; --bad:#B4231F;
+  --ar:"Cairo","Segoe UI",system-ui,sans-serif;
+}
+@font-face{font-family:"Cairo";src:url("fonts/cairo-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cairo";src:url("fonts/cairo-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Cairo";src:url("fonts/cairo-700.woff2") format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ar);font-size:15px;line-height:1.6;-webkit-text-size-adjust:100%}
+.topbar{background:var(--navy);color:#fff;padding:14px 18px}
+.brand{display:flex;align-items:center;gap:12px;max-width:1080px;margin:0 auto}
+.mark{width:34px;height:34px;flex:none;fill:none;stroke:#fff;stroke-width:1.4}
+h1{font-size:19px;margin:0;font-weight:700}
+.sub{margin:2px 0 0;font-size:12.5px;opacity:.85}
+.wrap{max-width:1080px;margin:18px auto;padding:0 16px 32px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items:start}
+@media (max-width:880px){.wrap{grid-template-columns:minmax(0,1fr);padding:0 12px 28px}}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}
+.pick{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.count{font-size:13.5px;color:var(--ink-2)}
+.hint{margin:10px 0 0;font-size:12.5px;color:var(--ink-2)}
+button{font-family:var(--ar);font-size:14px;font-weight:600;border-radius:10px;padding:10px 14px;cursor:pointer;border:1px solid transparent;min-height:44px;min-width:44px}
+.big{font-size:15px;padding:12px 18px}
+.primary{background:var(--accent);color:#fff}
+.primary:hover{background:var(--accent-2)}
+.primary:disabled{background:#9FB4C4;cursor:not-allowed}
+.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.ghost:hover{background:var(--soft)}
+.ghost:disabled{color:#9FB4C4;cursor:not-allowed}
+.list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.item{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:8px;background:#FBFDFE;min-width:0}
+.thumb{width:64px;height:64px;flex:none;border-radius:8px;background:var(--soft) center/cover no-repeat;border:1px solid var(--line)}
+.item .meta{min-width:0;flex:1}
+.item .name{font-size:13px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;direction:ltr;text-align:right}
+.item .dim{font-size:11.5px;color:var(--ink-2);line-height:1.35}
+.item .btns{display:flex;gap:6px;flex-wrap:wrap}
+.item .btns button{padding:8px 10px;font-size:12.5px;min-width:44px;min-height:44px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.status{margin:10px 0 0;font-size:13px;color:var(--ink-2);min-height:20px}
+.status.ok{color:var(--ok);font-weight:600}
+.status.err{color:var(--bad);font-weight:600}
+.opts h2{font-size:14px;margin:0 0 10px;color:var(--accent)}
+.field{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--ink-2);margin-bottom:12px}
+select{font-family:var(--ar);font-size:14px;padding:10px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:44px;width:100%}
+.dl{display:inline-flex;align-items:center;justify-content:center;margin-top:12px;min-height:44px;min-width:44px;padding:12px 18px;border-radius:10px;background:var(--ok);color:#fff;font-weight:700;text-decoration:none}
+.help{grid-column:1/-1;background:#FFF8E3;border:1px solid #EBDDA6;border-radius:12px;padding:8px 12px;color:#4A3D10;font-size:13px}
+.help summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px;display:flex;align-items:center}
+.help p{margin:6px 0 0;line-height:1.8}
+.site-foot{max-width:1080px;margin:0 auto;padding:0 16px 28px;font-size:12px;color:var(--ink-2);text-align:center}
+.site-foot a{color:var(--ink-2);display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 10px;vertical-align:middle}
+@media (max-width:520px){
+  .item{flex-wrap:wrap}
+  .item .meta{flex:1 1 calc(100% - 76px)}
+  .item .btns{flex:1 1 100%;justify-content:flex-start}
+}
+@media (max-width:430px){.thumb{width:56px;height:56px}.item .btns button{font-size:12px;padding:8px}}

@@ -1,0 +1,29 @@
+# BUILD — بصمة البناء (كل ملف لوحده)
+zip: sowar-pdf.zip
+zip_sha256: 4e968e82a41a0ff9bc04ab7edca9ff59ea484a82a1f5a4a6f50be4fc06ad47ce
+zip_bytes: 268968
+fetch_calls_app_code: 0
+fetch_calls_service_worker: 1  (same-origin cache only)
+external_urls_in_code: 3
+zip_deterministic: yes  (sorted entries, fixed 1980-01-01 timestamps, deflate 9)
+
+## هاش كل ملف جوّه الزيب
+LICENSE                cd5a414549ee8ee945655239f7893af24fa24e8dce43dd10b1bbf9f7dbfb9a99
+NOTICE                 5dfa88c8895441a19880008bef3ad8e05c6c0a7b69ba0317d2f51787ff71a15b
+README.md              80833a40772dfdfaab076214aee7f2b304f5ebaf26bce5ea531689e3d638bc40
+app.js                 180fc16dd56ec6af18f62de10e8b94cf2e4bb58615bd2f7feaaed265b755ac6f
+fonts/OFL.txt          ca2a87ccd77d27626af4e895fd59c8410c9361088d95db4b53ffa0911897d10d
+fonts/cairo-400.woff2  1b36945f5f6a3d1fed3783999b887d0c56cfd66a41a04212a28aa79abbdff0e1
+fonts/cairo-600.woff2  621909d2e4c8720d3af3a74028556956d343baaa5be48c47a0ad406607fc6515
+fonts/cairo-700.woff2  673212b4908a9a6366ad6beb8a8a58c91bc3cb7e6cc4802b315a240c2dd80eb9
+icon.svg               246e007042c98661598e20309367aede18f8475e78e6f4d971db380a190485be
+index.html             903d917e4f75adf12ab1637083c6e72b599d7e4069606726caa7cfaad882b2d9
+licenses.html          aad8f3f767ab8f64464cf5ad9d6d49fd450ffd72ae40cfcbb7a441009059e6a5
+manifest.webmanifest   418b1d8d0d837bd37c5e79255256b2bf3e9d4b23e1feaa3860036584a07eeda0
+privacy.html           51ff50bb81edc8a81b254d15b15d7673d30abc7acd3ccb44e67e23f60c5f4016
+robots.txt             16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95
+sitemap.xml            911371247eaa4c0410fb3350d0ae92229d7874d535e0f32318f60fffa6bf97bf
+styles.css             42f77795c003bae98cdbed638773714a793032cda7486fb2ac86b016184dc088
+sw.js                  342abae4b0a6aae8fdafb4e2c994efa7f25beaa986df75babe7cc6debb945a92
+vendor/LICENSE-pdf-lib.md f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb
+vendor/pdf-lib.min.js  0f9a5cad07941f0826586c94e089d89b918c46e5c17cf2d5a3c6f666e3bc694f

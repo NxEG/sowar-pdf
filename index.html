@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صور إلى PDF — حوّل صورك لملف PDF واحد على جهازك</title>
+<meta name="description" content="اختار صور من موبايلك، رتّبها، لفّها، وحوّلها لملف PDF واحد بمقاس A4 أو A5. كله على جهازك — مفيش رفع ولا سيرفر ولا حساب.">
+<meta name="theme-color" content="#123A5B">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M6 16.5l4-5 3 3.5 2-2.5 3 4" fill="none" stroke-width="1.8"/><circle cx="8.5" cy="8" r="1.4"/></svg>
+    <div>
+      <h1>صور إلى PDF</h1>
+      <p class="sub">صورك ما بتطلعش من جهازك · بدون حساب وبدون إنترنت</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <div class="pick">
+      <input id="files" type="file" accept="image/*" multiple hidden>
+      <button id="pickBtn" class="primary big" type="button">اختار صور</button>
+      <span id="count" class="count">مفيش صور لسه</span>
+    </div>
+    <p class="hint">بتقدر تختار أكتر من صورة مرة واحدة. الترتيب هنا هو ترتيب الصفحات فى الـPDF.</p>
+    <ul id="list" class="list"></ul>
+    <p id="status" class="status" aria-live="polite"></p>
+  </section>
+
+  <section class="card opts">
+    <h2>إعدادات الصفحة</h2>
+    <label class="field">مقاس الصفحة
+      <select id="size">
+        <option value="a4">A4 — ٢١ سم عرض · ٢٩٫٧ سم طول</option>
+        <option value="a5">A5 — ١٤٫٨ سم عرض · ٢١ سم طول</option>
+        <option value="fit">مقاس الصورة نفسها</option>
+      </select>
+    </label>
+    <label class="field">اتجاه الصفحة
+      <select id="orient">
+        <option value="portrait">عمودى</option>
+        <option value="landscape">أفقى</option>
+      </select>
+    </label>
+    <label class="field">الهامش
+      <select id="margin">
+        <option value="0">بدون هامش</option>
+        <option value="18">صغير (⁦٦⁩ مم)</option>
+        <option value="36">كبير (⁦١٢⁩ مم)</option>
+      </select>
+    </label>
+    <div class="actions">
+      <button id="makeBtn" class="primary big" type="button" disabled>اعمل PDF</button>
+      <button id="clearBtn" class="ghost" type="button" disabled>فضّى الكل</button>
+    </div>
+    <a id="dl" class="dl" href="#" download hidden>تنزيل الملف</a>
+  </section>
+
+  <details class="help">
+    <summary>إزاى أستخدمه؟</summary>
+    <p>١) دوس «اختار صور» واختار الصور من جهازك. ٢) رتّبها بالأسهم، ولفّ أى صورة لو طلعت مايلة. ٣) اختار مقاس الصفحة، ودوس «اعمل PDF». ٤) دوس «تنزيل الملف».</p>
+    <p>الصور بتتحوّل جوه المتصفح — مفيش حاجة بتترفع على أى سيرفر، والتطبيق بيشتغل بعد أول فتح حتى لو النت مقطوع.</p>
+  </details>
+</main>
+
+<footer class="site-foot">
+  <span>بياناتك على جهازك · <a href="privacy.html">الخصوصية</a> · <a href="licenses.html">الترخيص</a></span>
+</footer>
+
+<script src="vendor/pdf-lib.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
